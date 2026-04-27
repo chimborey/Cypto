@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom"; // --> Link component for navigation
-import Scorpion from '../../assets/Scorpion.jpg'; // --> Logo image
+import Scorpion from '../../assets/LKS.jpg'; // --> Logo image
 import { CiMenuFries } from "react-icons/ci"; // --> Menu icon
 import { MdOutlineCloseFullscreen } from "react-icons/md"; // --> Close menu icon
 export default function Navbar() {

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { FaFacebook } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa6";
 import { SiVercel } from "react-icons/si";
-import Scorpion from '../assets/Scorpion.jpg'
+import Scorpion from '../assets/LKS.jpg'
 import F1 from '../assets/app-store.svg'
 import F2 from '../assets/google-store.svg'
 export default function Footer() {
