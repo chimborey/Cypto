@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom"; // --> Link component for navigation
-import Scorpion from '../../assets/LKS.jpg'; // --> Logo image
+import CkC from '../../assets/CkC.jpg'; // --> Logo image
 import { CiMenuFries } from "react-icons/ci"; // --> Menu icon
 import { MdOutlineCloseFullscreen } from "react-icons/md"; // --> Close menu icon
 export default function Navbar() {
@@ -30,7 +30,7 @@ export default function Navbar() {
                   <nav className=" container h-14 flex justify-between items-center">
                         {/* logo */}
                         <Link to={'/'} className=" flex items-center gap-1">
-                              <img src={Scorpion} alt="Scorpion" className="w-12 h-12 rounded-full" />
+                              <img src={CkC} alt="Scorpion" className="w-12 h-12 rounded-full" />
                               <h3 className=" text-2xl font-bold text-white capitalize">cyp<span className=" text-yellow-500">to</span></h3>
                         </Link>
                         {/* menu */}

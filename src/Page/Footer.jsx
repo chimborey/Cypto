@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { FaFacebook } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa6";
 import { SiVercel } from "react-icons/si";
-import Scorpion from '../assets/LKS.jpg'
+import CkC from '../assets/CkC.jpg'
 import F1 from '../assets/app-store.svg'
 import F2 from '../assets/google-store.svg'
 export default function Footer() {
@@ -13,7 +13,7 @@ export default function Footer() {
                               {/* logo */}
                               <div className=" flex flex-col text-center md:text-start space-y-3" data-aos='zoom-in' data-aos-delay='300'>
                                     <Link to={'/'} className=" flex items-center gap-1">
-                                          <img src={Scorpion} alt="Scorpion" className="w-12 h-12 rounded-full" />
+                                          <img src={CkC} alt="Scorpion" className="w-12 h-12 rounded-full" />
                                           <h3 className=" text-2xl font-bold text-white capitalize">cyp<span className=" text-yellow-500">to</span></h3>
                                     </Link>
                                     <p className=" text-sm text-gray-400">Take your crypto venture to the next level with Crypgo Framer, the perfect template for startups and blockchain solutions.</p>
